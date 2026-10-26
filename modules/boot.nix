@@ -9,16 +9,12 @@
       };
     };
     initrd = {
-      systemd = {
-        enable = true;
-        fido2.enable = true;
-      };
+      systemd.fido2.enable = true;
 
       kernelModules = [ "amdgpu" ];
       luks.devices = {
         root = {
           device = "/dev/nvme0n1p2";
-          preLVM = true;
           crypttabExtraOpts = [ "fido2-device=auto" "token-timeout=3" ];
         };
       };
