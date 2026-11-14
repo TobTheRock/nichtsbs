@@ -34,10 +34,6 @@
     # hyprspace = { url = "github:KZDKM/Hyprspace"; };
     stylix.url = "github:danth/stylix";
     apple-fonts.url = "github:Lyndeno/apple-fonts.nix";
-    nixy-wallpapers = {
-      url = "github:anotherhadi/nixy-wallpapers";
-      flake = false;
-    };
     nur.url = "github:nix-community/NUR";
     fenix.url = "github:nix-community/fenix";
   };

@@ -9,7 +9,7 @@ let
     audio = [ "mpv.desktop" ];
     video = [ "mpv.desktop" ];
     directory = [ "thunar.desktop" ];
-    office = [ "onlyoffice-desktopeditors.desktop" ];
+    office = [ "startcenter.desktop" ];
     pdf = [ "okularApplication_pdf.desktop" ];
     terminal = [ "kitty.desktop" ];
     discord = [ "discord.desktop" ];
