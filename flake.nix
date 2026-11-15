@@ -23,7 +23,7 @@
     # building until the upstream flake is updated.
     claude-desktop.url = "github:k3d3/claude-desktop-linux-flake";
 
-    hyprland.url = "github:hyprwm/Hyprland?submodules=1";
+    hyprland.url = "github:hyprwm/Hyprland";
     hyprland-plugins = {
       url = "github:hyprwm/hyprland-plugins";
       inputs.hyprland.follows = "hyprland";
