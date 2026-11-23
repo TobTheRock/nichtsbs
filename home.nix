@@ -10,6 +10,8 @@
   ];
 
   stylix.enableReleaseChecks = false;
+  # ponytail: home-manager dropped programs.wayprompt, stylix still sets it; remove once stylix catches up
+  stylix.targets.wayprompt.enable = false;
 
   home = {
     inherit (config.var) username;
